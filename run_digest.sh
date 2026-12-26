@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Tech Morning Digest (Codex Luna summaries)
-# Run daily to send release notes summary via Telegram
+# Run weekly to send release notes summary via Telegram
 # Designed for cron automation with logging
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"

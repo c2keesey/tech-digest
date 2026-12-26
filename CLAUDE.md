@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What This Is
 
-A daily tech release digest system that fetches release notes from GitHub repos and web changelogs, parses them with Claude CLI, and sends formatted summaries via Telegram. It also includes a Telegram bot that lets you send messages to a headless Claude Code session to modify the repo remotely.
+A weekly tech release digest system that fetches release notes from GitHub repos and web changelogs, parses them with Claude CLI, and sends formatted summaries via Telegram. It also includes a Telegram bot that lets you send messages to a headless Claude Code session to modify the repo remotely.
 
 ## Commands
 
